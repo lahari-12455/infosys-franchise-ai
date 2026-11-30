@@ -121,13 +121,10 @@ Simulators display clear assumptions, 10th to 90th percentile ranges, and fixed 
 • RBAC Security: Verified Admin-only access to teaching and system panels and 403 enforcement for non-admin accounts.
 
 9. Screenshots and Evidence
-
-
-
-
-
-
-
+<img width="1481" height="837" alt="image" src="https://github.com/user-attachments/assets/669aaff5-36b2-45dc-9f46-2e07069fc06d" />
+<img width="953" height="912" alt="image" src="https://github.com/user-attachments/assets/0f340df2-0f98-48bd-b584-e0db52a12004" />
+<img width="948" height="917" alt="image" src="https://github.com/user-attachments/assets/0bfbf3e4-a8ca-47db-8ff7-073e9893c264" />
+<img width="1600" height="764" alt="image" src="https://github.com/user-attachments/assets/cc99de80-69c5-4202-9b6e-8152fa81e4e2" />
 
 10. Security and Repository Guidelines
 
